@@ -2,7 +2,7 @@ ontology flightengine bundles
     corporigido from <corporigido.tonto>
     cinematica from <cinematica.tonto>
     matematica from <matematica.tonto>
-    dinamica from <dinamica.tonto>
-    dinamica.restricoes from <restricoes.tonto>
-    dinamica.aerodinamica from <aerodinamica.tonto>
+    dinamica from <dinamica/dinamica.tonto>
+    dinamica.restricoes from <dinamica/restricoes.tonto>
+    dinamica.aerodinamica from <dinamica/aerodinamica.tonto>
     aviao from <aviao.tonto>
