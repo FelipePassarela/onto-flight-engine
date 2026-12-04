@@ -1,0 +1,42 @@
+package cinematica in flightengine
+
+use corporigido
+use matematica
+
+quality CinematicaLinear
+
+subkind Posicao specializes CinematicaLinear {
+    valor: Vector3
+    @characterization [1] -- [1] (const) CorpoRigido
+}
+
+subkind VelocidadeLinear specializes CinematicaLinear {
+    valor: Vector3
+    @characterization [1] -- [1] (const) CorpoRigido
+}
+
+subkind AceleracaoLinear specializes CinematicaLinear {
+    valor: Vector3
+    @characterization [1] -- [1] (const) CorpoRigido
+}
+
+disjoint complete genset CinematicasLineares where Posicao, VelocidadeLinear, AceleracaoLinear specializes CinematicaLinear
+
+quality CinematicaAngular
+
+subkind Orientacao specializes CinematicaAngular {
+    valor: Quaternion
+    @characterization [1] -- [1] (const) CorpoRigido
+}
+
+subkind VelocidadeAngular specializes CinematicaAngular {
+    valor: Vector3
+    @characterization [1] -- [1] (const) CorpoRigido
+}
+
+subkind AceleracaoAngular specializes CinematicaAngular {
+    valor: Vector3
+    @characterization [1] -- [1] (const) CorpoRigido
+}
+
+disjoint complete genset CinematicasAngulares where Orientacao, VelocidadeAngular, AceleracaoAngular specializes CinematicaAngular

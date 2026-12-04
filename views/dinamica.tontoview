@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "content": {
+    "scope": "file",
+    "showExternalReferences": true,
+    "showDatatypes": true,
+    "showGensets": true,
+    "derivedMaterialMode": "both"
+  },
+  "display": {
+    "taxonomyOnly": false,
+    "partonomyOnly": false,
+    "routing": "straight",
+    "fontFamily": "sans",
+    "fontSize": "medium",
+    "showAttributes": true,
+    "showCardinalities": true,
+    "showExactlyOne": false,
+    "showRelationNames": true,
+    "showRelationStereotypes": true,
+    "showEndDecorations": true,
+    "showRoleNames": true,
+    "showColors": true,
+    "transparentBackground": false,
+    "showLegend": false,
+    "showPackageGroups": true,
+    "qualifyNames": false
+  },
+  "layout": {
+    "direction": "DOWN",
+    "associationDistance": 100,
+    "nodeSpacing": 60,
+    "rankSpacing": 100,
+    "groupByPackage": false
+  },
+  "nodes": {
+    "dinamica::ForçaResultante": {
+      "x": 455,
+      "y": 456
+    },
+    "dinamica::ForcaResultante": {
+      "x": 440,
+      "y": 209
+    },
+    "dinamica::MomentoLinear": {
+      "x": 649,
+      "y": 209
+    },
+    "dinamica::DinamicaAngular": {
+      "x": 200,
+      "y": 16
+    },
+    "dinamica::TorqueResultante": {
+      "x": 664,
+      "y": 456
+    },
+    "dinamica::MomentoAngular": {
+      "x": -144,
+      "y": 224
+    },
+    "corporigido::CorpoRigido": {
+      "x": 674,
+      "y": 678
+    },
+    "dinamica::AplicaçãoDeForça": {
+      "x": 676,
+      "y": 216
+    },
+    "dinamica::TrechoDeAtuaçãoDaForça": {
+      "x": 691,
+      "y": 653
+    },
+    "dinamica::ForçaGravitacional": {
+      "x": 240,
+      "y": 461
+    },
+    "dinamica::ForçaAerodinâmica": {
+      "x": 12,
+      "y": 461
+    },
+    "dinamica::ForçaPropulsiva": {
+      "x": 467,
+      "y": 461
+    },
+    "dinamica::FonteDeForça": {
+      "x": 247,
+      "y": 12
+    },
+    "dinamica::FonteGravitacional": {
+      "x": 449,
+      "y": 216
+    },
+    "dinamica::FonteAerodinâmica": {
+      "x": 221,
+      "y": 216
+    },
+    "dinamica::FontePropulsiva": {
+      "x": 12,
+      "y": 216
+    }
+  },
+  "edges": {}
+}

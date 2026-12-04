@@ -1,0 +1,35 @@
+package dinamica in flightengine
+
+use corporigido
+use matematica
+
+quality TorqueResultante {
+    valor: Vector3
+    @characterization [1] -- [1] (const) CorpoRigido
+}
+
+event AplicaçãoDeForça {
+    contribuição: const Vector3
+    pontoAplicaçãoLocal: const Vector3 [0..1]
+}
+
+@participation relation CorpoRigido (const) [1] -- recebeu -- [*] (addOnly) AplicaçãoDeForça
+
+quality ForçaResultante {
+    valor: Vector3
+    @characterization [1] -- [1] (const) CorpoRigido
+}
+
+situation FonteDeForça
+
+@triggering relation FonteDeForça (const) [1] -- dáOrigemA -- [0..1] (addOnly) AplicaçãoDeForça
+
+relation AplicaçãoDeForça (addOnly) [*] -- contribuiuParaForça -- [1] (const) ForçaResultante
+
+relation AplicaçãoDeForça (addOnly) [*] -- contribuiuParaTorque -- [0..1] (const) TorqueResultante
+
+subkind FonteGravitacional specializes FonteDeForça
+
+subkind FonteAerodinâmica specializes FonteDeForça
+
+subkind FontePropulsiva specializes FonteDeForça

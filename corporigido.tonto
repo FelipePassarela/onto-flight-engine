@@ -1,0 +1,20 @@
+package corporigido in flightengine
+
+use matematica
+
+kind CorpoRigido
+
+quality Massa {
+    valor: number
+    @characterization [1] -- [1] (const) CorpoRigido
+}
+
+quality CentroDeMassa {
+    posicaoLocal: Vector3
+    @characterization [1] -- [1] (const) CorpoRigido
+}
+
+quality MomentoDeInercia {
+    valor: TensorDeInercia
+    @characterization [1] -- [1] (const) CorpoRigido
+}

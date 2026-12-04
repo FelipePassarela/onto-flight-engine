@@ -1,0 +1,23 @@
+package matematica in flightengine
+
+datatype Vector3 {
+    x: const number
+    y: const number
+    z: const number
+}
+
+datatype TensorDeInercia {
+    xx: const number
+    yy: const number
+    zz: const number
+    xy: const number
+    xz: const number
+    yz: const number
+}
+
+datatype Quaternion {
+    x: const number
+    y: const number
+    z: const number
+    w: const number
+}
