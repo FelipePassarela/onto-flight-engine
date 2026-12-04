@@ -1,0 +1,32 @@
+package dinamica.aerodinamica in flightengine
+
+use corporigido
+use dinamica
+use matematica
+
+kind SuperfícieAerodinâmica {
+    áreaDeReferência: const number
+    orientaçãoLocal: Quaternion
+}
+
+@componenthood relation CorpoRigido (const) [1] <>-- [*] SuperfícieAerodinâmica
+
+datatype EscoamentoRelativo {
+    velocidadeRelativa: const Vector3
+    densidadeDoAr: const number
+}
+
+subkind FonteAerodinâmica specializes FonteDeForça {
+    escoamento: const EscoamentoRelativo
+    ânguloDeAtaque: const derived number [0..1]
+    coeficienteDeSustentação: const number
+    coeficienteDeArrasto: const number
+    @presence [*] -- envolve -- [1] (const) SuperfícieAerodinâmica
+}
+
+subkind AplicaçãoDeForçaAerodinâmica specializes AplicaçãoDeForça {
+    sustentação: const Vector3
+    arrasto: const Vector3
+}
+
+@triggering relation FonteAerodinâmica (const) [1] -- [0..1] (addOnly) AplicaçãoDeForçaAerodinâmica specializes FonteDeForça.dáOrigemA

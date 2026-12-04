@@ -4,3 +4,4 @@ ontology flightengine bundles
     matematica from <matematica.tonto>
     dinamica from <dinamica.tonto>
     dinamica.restricoes from <restricoes.tonto>
+    dinamica.aerodinamica from <aerodinamica.tonto>

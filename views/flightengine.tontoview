@@ -35,24 +35,28 @@
   },
   "nodes": {
     "package:corporigido": {
-      "x": 221,
-      "y": 217
+      "x": 142,
+      "y": 220
     },
     "package:cinematica": {
-      "x": 30,
+      "x": 61,
       "y": 387
     },
     "package:matematica": {
-      "x": 113,
+      "x": 141,
       "y": 50
     },
     "package:dinamica": {
-      "x": 209,
+      "x": 262,
       "y": 387
     },
     "package:dinamica.restricoes": {
-      "x": 215,
-      "y": 552
+      "x": 72,
+      "y": 555
+    },
+    "package:dinamica.aerodinamica": {
+      "x": 277,
+      "y": 555
     }
   },
   "edges": {}

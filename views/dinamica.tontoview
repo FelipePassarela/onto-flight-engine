@@ -35,8 +35,8 @@
   },
   "nodes": {
     "dinamica::ForçaResultante": {
-      "x": 455,
-      "y": 456
+      "x": 239,
+      "y": 450
     },
     "dinamica::ForcaResultante": {
       "x": 440,
@@ -51,20 +51,20 @@
       "y": 16
     },
     "dinamica::TorqueResultante": {
-      "x": 664,
-      "y": 456
+      "x": 448,
+      "y": 450
     },
     "dinamica::MomentoAngular": {
       "x": -144,
       "y": 224
     },
     "corporigido::CorpoRigido": {
-      "x": 674,
-      "y": 678
+      "x": 457,
+      "y": 672
     },
     "dinamica::AplicaçãoDeForça": {
-      "x": 676,
-      "y": 216
+      "x": 448,
+      "y": 211
     },
     "dinamica::TrechoDeAtuaçãoDaForça": {
       "x": 691,
@@ -83,20 +83,16 @@
       "y": 461
     },
     "dinamica::FonteDeForça": {
-      "x": 247,
+      "x": 235,
       "y": 12
     },
     "dinamica::FonteGravitacional": {
-      "x": 449,
-      "y": 216
-    },
-    "dinamica::FonteAerodinâmica": {
       "x": 221,
-      "y": 216
+      "y": 211
     },
     "dinamica::FontePropulsiva": {
       "x": 12,
-      "y": 216
+      "y": 211
     }
   },
   "edges": {}

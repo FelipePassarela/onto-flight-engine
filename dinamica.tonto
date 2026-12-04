@@ -30,6 +30,4 @@ relation AplicaçãoDeForça (addOnly) [*] -- contribuiuParaTorque -- [0..1] (co
 
 subkind FonteGravitacional specializes FonteDeForça
 
-subkind FonteAerodinâmica specializes FonteDeForça
-
 subkind FontePropulsiva specializes FonteDeForça
