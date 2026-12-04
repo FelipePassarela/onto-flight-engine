@@ -1,0 +1,49 @@
+package aviao in flightengine
+
+use corporigido
+use dinamica.aerodinamica
+use dinamica.restricoes
+
+subkind Avião specializes CorpoRigido
+
+@componenthood relation Avião [0..1] <>-- [*] Asa
+@componenthood relation Avião [0..1] <>-- [*] EstabilizadorHorizontal
+@componenthood relation Avião [0..1] <>-- [*] EstabilizadorVertical
+@componenthood relation Avião [0..1] <>-- [*] Aileron
+@componenthood relation Avião [0..1] <>-- [*] Profundor
+@componenthood relation Avião [0..1] <>-- [*] Leme
+@componenthood relation Avião [0..1] <>-- [*] Flap
+
+/// Superfície de sustentação ou estabilização à qual uma superfície de comando pode ser articulada.
+subkind SuperfícieDeVoo specializes SuperfícieAerodinâmica
+
+subkind Asa specializes SuperfícieDeVoo
+subkind EstabilizadorHorizontal specializes SuperfícieDeVoo
+subkind EstabilizadorVertical specializes SuperfícieDeVoo
+
+subkind SuperfícieDeComando specializes SuperfícieAerodinâmica
+subkind Aileron specializes SuperfícieDeComando
+subkind Profundor specializes SuperfícieDeComando
+subkind Leme specializes SuperfícieDeComando
+subkind Flap specializes SuperfícieDeComando
+
+// Cada dobradiça liga duas superfícies e restringe os corpos rígidos que as contêm.
+
+subkind JuntaDeAileron specializes JuntaDeDobradiça
+relation Asa (const) [1] -- abrigaJuntaDeAileron -- [*] JuntaDeAileron
+relation Aileron (const) [1] -- éArticuladoPor -- [0..1] JuntaDeAileron
+
+subkind JuntaDeFlap specializes JuntaDeDobradiça
+relation Asa (const) [1] -- abrigaJuntaDeFlap -- [*] JuntaDeFlap
+relation Flap (const) [1] -- éArticuladoPor -- [0..1] JuntaDeFlap
+
+subkind JuntaDeProfundor specializes JuntaDeDobradiça
+relation EstabilizadorHorizontal (const) [1] -- abrigaJuntaDeProfundor -- [*] JuntaDeProfundor
+relation Profundor (const) [1] -- éArticuladoPor -- [0..1] JuntaDeProfundor
+
+subkind JuntaDeLeme specializes JuntaDeDobradiça
+relation EstabilizadorVertical (const) [1] -- abrigaJuntaDeLeme -- [*] JuntaDeLeme
+relation Leme (const) [1] -- éArticuladoPor -- [0..1] JuntaDeLeme
+
+relation SuperfícieAerodinâmica (const) [0..1] -- éFixadaPor -- [0..1] JuntaFixa
+relation Avião (const) [0..1] -- recebeJuntaFixa -- [*] JuntaFixa

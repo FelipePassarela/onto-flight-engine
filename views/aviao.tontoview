@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "content": {
+    "scope": "file",
+    "showExternalReferences": true,
+    "showDatatypes": true,
+    "showGensets": true,
+    "derivedMaterialMode": "both"
+  },
+  "display": {
+    "taxonomyOnly": false,
+    "partonomyOnly": false,
+    "routing": "straight",
+    "fontFamily": "sans",
+    "fontSize": "medium",
+    "showAttributes": true,
+    "showCardinalities": true,
+    "showExactlyOne": false,
+    "showRelationNames": true,
+    "showRelationStereotypes": true,
+    "showEndDecorations": true,
+    "showRoleNames": true,
+    "showColors": true,
+    "transparentBackground": false,
+    "showLegend": false,
+    "showPackageGroups": true,
+    "qualifyNames": false
+  },
+  "layout": {
+    "direction": "RIGHT",
+    "associationDistance": 100,
+    "nodeSpacing": 60,
+    "rankSpacing": 100,
+    "groupByPackage": false
+  },
+  "nodes": {
+    "aviao::Avião": {
+      "x": 406,
+      "y": 570
+    },
+    "corporigido::CorpoRigido": {
+      "x": 256,
+      "y": 712
+    },
+    "dinamica.aerodinamica::SuperfícieAerodinâmica": {
+      "x": -200,
+      "y": 536
+    },
+    "dinamica.restricoes::RestriçãoDeJunta": {
+      "x": 210,
+      "y": 475
+    },
+    "aviao::Asa": {
+      "x": 713,
+      "y": 408
+    },
+    "aviao::SuperfícieDeComando": {
+      "x": 328,
+      "y": 400
+    },
+    "aviao::EstabilizadorHorizontal": {
+      "x": 684,
+      "y": 936
+    },
+    "aviao::EstabilizadorVertical": {
+      "x": 689,
+      "y": 1068
+    },
+    "aviao::Aileron": {
+      "x": 703,
+      "y": 144
+    },
+    "aviao::Profundor": {
+      "x": 703,
+      "y": 672
+    },
+    "aviao::Leme": {
+      "x": 703,
+      "y": 804
+    },
+    "aviao::Flap": {
+      "x": 703,
+      "y": 276
+    },
+    "dinamica.restricoes::JuntaDeDobradiça": {
+      "x": 720,
+      "y": 540
+    },
+    "aviao::SuperfícieDeVoo": {
+      "x": 288,
+      "y": 944
+    },
+    "aviao::JuntaDeComando": {
+      "x": 264,
+      "y": 484
+    },
+    "aviao::JuntaFixaDeSuperfície": {
+      "x": 12,
+      "y": 484
+    },
+    "dinamica.restricoes::JuntaFixa": {
+      "x": 136,
+      "y": 568
+    },
+    "aviao::AsaComAileron": {
+      "x": 1490,
+      "y": 722
+    },
+    "aviao::AileronArticulado": {
+      "x": 483,
+      "y": 722
+    },
+    "aviao::JuntaDeAileron": {
+      "x": 1088,
+      "y": 336
+    },
+    "aviao::AsaComFlap": {
+      "x": 1690,
+      "y": 722
+    },
+    "aviao::FlapArticulado": {
+      "x": 990,
+      "y": 722
+    },
+    "aviao::JuntaDeFlap": {
+      "x": 1096,
+      "y": 528
+    },
+    "aviao::EstabilizadorHorizontalComProfundor": {
+      "x": 2170,
+      "y": 722
+    },
+    "aviao::ProfundorArticulado": {
+      "x": 759,
+      "y": 722
+    },
+    "aviao::JuntaDeProfundor": {
+      "x": 1088,
+      "y": 672
+    },
+    "aviao::EstabilizadorVerticalComLeme": {
+      "x": 1189,
+      "y": 722
+    },
+    "aviao::LemeArticulado": {
+      "x": 191,
+      "y": 722
+    },
+    "aviao::JuntaDeLeme": {
+      "x": 1096,
+      "y": 1056
+    }
+  },
+  "edges": {}
+}
