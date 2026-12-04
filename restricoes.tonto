@@ -7,10 +7,13 @@ use matematica
 role CorpoRestrito specializes CorpoRigido
 
 relator RestriçãoMecânica {
-    @mediation [1..*] -- [2] (const) CorpoRestrito
+    @mediation [1..*] -- restringe -- [2] (const corposRestritos) CorpoRestrito
 }
 
-subkind RestriçãoDeJunta specializes RestriçãoMecânica
+subkind RestriçãoDeJunta specializes RestriçãoMecânica {
+    ancoragemLocalA: const Vector3
+    ancoragemLocalB: const Vector3
+}
 
 subkind JuntaFixa specializes RestriçãoDeJunta
 
