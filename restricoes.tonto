@@ -2,6 +2,7 @@ package dinamica.restricoes in flightengine
 
 use corporigido
 use dinamica
+use matematica
 
 role CorpoRestrito specializes CorpoRigido
 
@@ -9,12 +10,29 @@ relator RestriçãoMecânica {
     @mediation [1..*] -- [2] (const) CorpoRestrito
 }
 
-subkind RestriçãoDeDobradiça specializes RestriçãoMecânica
+subkind RestriçãoDeJunta specializes RestriçãoMecânica
 
-subkind RestriçãoFixa specializes RestriçãoMecânica
+subkind JuntaFixa specializes RestriçãoDeJunta
 
-disjoint genset TiposDeRestrição where RestriçãoDeDobradiça, RestriçãoFixa specializes RestriçãoMecânica
+subkind JuntaDeDobradiça specializes RestriçãoDeJunta
+
+disjoint genset TiposDeJunta where JuntaFixa, JuntaDeDobradiça specializes RestriçãoDeJunta
+
+subkind RestriçãoDeContato specializes RestriçãoMecânica
+
+disjoint genset TiposDeRestrição where RestriçãoDeJunta, RestriçãoDeContato specializes RestriçãoMecânica
 
 subkind FonteDeForçaDeRestrição specializes FonteDeForça
 
 relation RestriçãoMecânica (const) [1] -- fundamenta -- [*] (addOnly) FonteDeForçaDeRestrição
+
+event Colisão {
+    pontoDeContato: const Vector3
+    normalDeContato: const Vector3
+    impulsoNormal: const number [0..1]
+}
+
+historicalRole CorpoColidido specializes CorpoRigido
+@participation relation CorpoColidido (const) [2] -- [1..*] (addOnly) Colisão
+
+relation Colisão (addOnly) [*] -- originou -- [0..1] (const) RestriçãoDeContato

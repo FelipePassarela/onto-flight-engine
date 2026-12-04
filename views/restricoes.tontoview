@@ -35,15 +35,15 @@
   },
   "nodes": {
     "dinamica.restricoes::CorpoRestrito": {
-      "x": 723,
-      "y": 214
+      "x": 530,
+      "y": 209
     },
     "CorpoRigido": {
       "x": 1202,
       "y": 27
     },
     "dinamica.restricoes::RestriçãoMecânica": {
-      "x": 473,
+      "x": 288,
       "y": 12
     },
     "restricoes::RestriçãoDeDistância": {
@@ -71,7 +71,7 @@
       "y": 27
     },
     "corporigido::CorpoRigido": {
-      "x": 741,
+      "x": 566,
       "y": 12
     },
     "dinamica.restricoes::RestriçãoDeDistância": {
@@ -82,21 +82,41 @@
       "x": 767,
       "y": 219
     },
-    "dinamica.restricoes::RestriçãoDeDobradiça": {
-      "x": 478,
-      "y": 214
-    },
-    "dinamica.restricoes::RestriçãoFixa": {
+    "dinamica.restricoes::RestriçãoDeJunta": {
       "x": 280,
-      "y": 214
+      "y": 209
+    },
+    "dinamica.restricoes::JuntaFixa": {
+      "x": 65,
+      "y": 406
     },
     "dinamica.restricoes::FonteDeForçaDeRestrição": {
       "x": 12,
-      "y": 214
+      "y": 209
     },
     "dinamica::FonteDeForça": {
-      "x": 19,
+      "x": 17,
       "y": 12
+    },
+    "dinamica.restricoes::RestriçãoDeContato": {
+      "x": 422,
+      "y": 665
+    },
+    "dinamica.restricoes::Colisão": {
+      "x": 680,
+      "y": 406
+    },
+    "dinamica.restricoes::CorpoQueColidiu": {
+      "x": 922,
+      "y": 211
+    },
+    "dinamica.restricoes::CorpoColidido": {
+      "x": 728,
+      "y": 209
+    },
+    "dinamica.restricoes::JuntaDeDobradiça": {
+      "x": 263,
+      "y": 406
     }
   },
   "edges": {}
