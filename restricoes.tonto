@@ -1,0 +1,20 @@
+package dinamica.restricoes in flightengine
+
+use corporigido
+use dinamica
+
+role CorpoRestrito specializes CorpoRigido
+
+relator RestriçãoMecânica {
+    @mediation [1..*] -- [2] (const) CorpoRestrito
+}
+
+subkind RestriçãoDeDobradiça specializes RestriçãoMecânica
+
+subkind RestriçãoFixa specializes RestriçãoMecânica
+
+disjoint genset TiposDeRestrição where RestriçãoDeDobradiça, RestriçãoFixa specializes RestriçãoMecânica
+
+subkind FonteDeForçaDeRestrição specializes FonteDeForça
+
+relation RestriçãoMecânica (const) [1] -- fundamenta -- [*] (addOnly) FonteDeForçaDeRestrição

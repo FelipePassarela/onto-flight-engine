@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "content": {
+    "scope": "file",
+    "showExternalReferences": true,
+    "showDatatypes": true,
+    "showGensets": true,
+    "derivedMaterialMode": "both"
+  },
+  "display": {
+    "taxonomyOnly": false,
+    "partonomyOnly": false,
+    "routing": "straight",
+    "fontFamily": "sans",
+    "fontSize": "medium",
+    "showAttributes": true,
+    "showCardinalities": true,
+    "showExactlyOne": false,
+    "showRelationNames": true,
+    "showRelationStereotypes": true,
+    "showEndDecorations": true,
+    "showRoleNames": true,
+    "showColors": true,
+    "transparentBackground": false,
+    "showLegend": false,
+    "showPackageGroups": true,
+    "qualifyNames": false
+  },
+  "layout": {
+    "direction": "DOWN",
+    "associationDistance": 100,
+    "nodeSpacing": 60,
+    "rankSpacing": 100,
+    "groupByPackage": false
+  },
+  "nodes": {
+    "dinamica.restricoes::CorpoRestrito": {
+      "x": 723,
+      "y": 214
+    },
+    "CorpoRigido": {
+      "x": 1202,
+      "y": 27
+    },
+    "dinamica.restricoes::RestriçãoMecânica": {
+      "x": 473,
+      "y": 12
+    },
+    "restricoes::RestriçãoDeDistância": {
+      "x": 525,
+      "y": 219
+    },
+    "restricoes::RestriçãoEsférica": {
+      "x": 767,
+      "y": 219
+    },
+    "restricoes::RestriçãoDeDobradiça": {
+      "x": 12,
+      "y": 219
+    },
+    "restricoes::RestriçãoFixa": {
+      "x": 986,
+      "y": 219
+    },
+    "restricoes::FonteDeForçaDeRestrição": {
+      "x": 257,
+      "y": 219
+    },
+    "FonteDeForça": {
+      "x": 262,
+      "y": 27
+    },
+    "corporigido::CorpoRigido": {
+      "x": 741,
+      "y": 12
+    },
+    "dinamica.restricoes::RestriçãoDeDistância": {
+      "x": 392,
+      "y": 200
+    },
+    "dinamica.restricoes::RestriçãoEsférica": {
+      "x": 767,
+      "y": 219
+    },
+    "dinamica.restricoes::RestriçãoDeDobradiça": {
+      "x": 478,
+      "y": 214
+    },
+    "dinamica.restricoes::RestriçãoFixa": {
+      "x": 280,
+      "y": 214
+    },
+    "dinamica.restricoes::FonteDeForçaDeRestrição": {
+      "x": 12,
+      "y": 214
+    },
+    "dinamica::FonteDeForça": {
+      "x": 19,
+      "y": 12
+    }
+  },
+  "edges": {}
+}
